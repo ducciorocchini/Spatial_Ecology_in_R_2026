@@ -1,8 +1,12 @@
 # Code for implementing multivariate analysis on remote sensing data
 
 # Packages
+# install.packages("GGally")
+
 library(terra)
 library(imageRy)
+library(GGally)
+
 
 # Importing the data
 im.list()
@@ -19,7 +23,6 @@ sent <- im.import("sentinel.png")
 pairs(sent)
 
 # using GGally::ggpairs() function to make a fancier piars  
-library(GGally)
 
 set.seed(42)
 
