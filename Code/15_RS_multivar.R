@@ -53,3 +53,26 @@ bands <- terra::spatSample(
 names(bands) <- c("NIR", "Red", "Green")
 
 ggpairs(bands)
+
+# Exercise:
+# Import all the Sentinel2_NDVI etc. images in a single stack
+# Apply the ggpairs() function to the stack
+# How many bands were present in the original stack? How many pairwise plots you attained?
+
+# Importing the data
+ndvi <- im.import("Sentinel2_NDVI")
+
+# Creating data for the plot
+set.seed(42)
+
+bands <- terra::spatSample(
+  ndvi,
+  size = 100,
+  method = "random",
+  na.rm = TRUE,
+  as.df = TRUE
+)
+
+names(bands) <- c("FEB", "MAY", "AUG", "NOV")
+
+ggpairs(bands)
