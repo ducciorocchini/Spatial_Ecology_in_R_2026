@@ -37,3 +37,19 @@ bands <- terra::spatSample(
 names(bands) <- c("NIR", "Red", "Green")
 
 ggpairs(bands)
+
+# Exercise: select 100 points and make the graph
+
+set.seed(42)
+
+bands <- terra::spatSample(
+  sent,
+  size = 100,
+  method = "random",
+  na.rm = TRUE,
+  as.df = TRUE
+)
+
+names(bands) <- c("NIR", "Red", "Green")
+
+ggpairs(bands)
