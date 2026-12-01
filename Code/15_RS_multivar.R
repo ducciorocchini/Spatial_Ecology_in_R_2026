@@ -1,0 +1,36 @@
+# Code for implementing multivariate analysis on remote sensing data
+
+# Packages
+library(terra)
+library(imageRy)
+
+# Importing the data
+im.list()
+sent <- im.import("sentinel.png")
+
+# layer 1 = NIR
+# layer 2 = red
+# layer 3 = green
+
+# N (N-1) / 2 : number of graphs
+# Image with 10 layers: (10 * 9) / 2 = 45 graphs
+# Image with three layers: (3 * 2) / 2 = 3 graphs
+
+pairs(sent)
+
+# using GGally::ggpairs() function to make a fancier piars  
+library(GGally)
+
+set.seed(42)
+
+bands <- terra::spatSample(
+  sent,
+  size = 1000,
+  method = "random",
+  na.rm = TRUE,
+  as.df = TRUE
+)
+
+names(bands) <- c("NIR", "Red", "Green")
+
+ggpairs(bands)
