@@ -14,7 +14,8 @@ Material cited during lectures.
 + [Lazy - Deppe Purple](https://www.youtube.com/watch?v=KnIgXtE4K5U&list=RDKnIgXtE4K5U&start_radio=1) - learning to be lazy is demanding but rewarding
 + [If - Pink Floyd](https://youtu.be/e7t7aQLcik0?si=Ob5pC8p193t-L2uN) - recalliing the if else construct
 + [Days - The Kinks](https://www.youtube.com/watch?v=sfyzaiT_rRU) - we will wait the theses defenses before meeting again
-+ [The Great Gig in the Sky - Pink Floyd](https://www.youtube.com/watch?v=2PMnJ_Luk_o) - part of the album The Dark Side of the Moon, showing a prism with light decomposition in its cover, strictly related to the electromagnetic spectrum in remote sensing data analysis for ecosystem monitoring 
++ [The Great Gig in the Sky - Pink Floyd](https://www.youtube.com/watch?v=2PMnJ_Luk_o) - part of the album The Dark Side of the Moon, showing a prism with light decomposition in its cover, strictly related to the electromagnetic spectrum in remote sensing data analysis for ecosystem monitoring
++ [Red Hot Chili Peppers - Can't Stop](https://www.youtube.com/watch?v=8DyziWtkfBw) - can't stop doing great stats on RS data
 
 ## Books
 + [R Coding for Ecology](https://doi.org/10.1007/978-3-031-99665-8) - book suggested for the course
@@ -24,3 +25,4 @@ Material cited during lectures.
 + [Atlas of the Real World](https://www.dannydorling.org/wp-content/files/dannydorling_publication_id0891.pdf) - Dealing with cartograms
 + [The Hitchhiker's Guide to the Galaxy](https://en.wikipedia.org/wiki/The_Hitchhiker%27s_Guide_to_the_Galaxy_(novel)) - for the set.seed(42)
 + [Flatland: A Romance of Many Dimensions - E.A. Abbott](https://en.wikipedia.org/wiki/Flatland) - once we spoke about multivariate analysis
++ [Applied Spatial Data Analysis with R . Edzer Pebesma](https://link.springer.com/book/10.1007/978-1-4614-7618-4) - statistics on spatial data
