@@ -21,7 +21,11 @@ ndvi
 plot(ndvi[[1]], ndvi[[2]])
 
 # Using Locally Estimated Scatterplot Smoothing
-# copy/paste the function im.loess() inside R
+# copy/paste the function im.loess() inside R:
+# https://github.com/ducciorocchini/imageRy/blob/main/R/im.loess.R
+# Or you copy paste the function, or you make of the following link with the source() function
+source("https://raw.githubusercontent.com/ducciorocchini/imageRy/main/R/im.loess.R")
+
 # now you can use it
 im.loess(ndvi[[1]], ndvi[[2]])
 
