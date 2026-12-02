@@ -100,7 +100,7 @@ sdnir <- focal(sent[[1]], mw=3, fun="sd")
 plot(sdnir)
 
 # Multiframe comparison using patchwork
-p1 <- im.ggplot(sdnir, col=viridis(100))
+p1 <- im.ggplot(sdnir)
 p2 <- im.ggplot(sdpc1)
 # with patchwork:
 p1 + p2
