@@ -16,7 +16,7 @@ For example, a map with a vegetation index on the X-axis and soil moisture on th
 
 In the figure, X increases from left to right and Y increases from bottom to top. In each square, the first number is the X class and the second is the Y class.
 
-![Nine-color bivariate legend. The vegetation index increases to the right, and soil moisture increases upward.](figures/bivariate_legend.png)
+<img width="1098" height="972" alt="bivariate_legend" src="https://github.com/user-attachments/assets/0d9b66fd-75c4-4984-a137-ead282e7d9dd" />
 
 *Figure 1. A 3 × 3 legend. The corners show the four extreme combinations.*
 
@@ -29,7 +29,8 @@ In the figure, X increases from left to right and Y increases from bottom to top
 
 ## Following a pixel from measurement to map
 
-![Two simulated rasters and the resulting bivariate map. The circled pixel has a high vegetation index and medium soil moisture.](figures/bivariate_rasters.png)
+<img width="1980" height="819" alt="bivariate_rasters" src="https://github.com/user-attachments/assets/54b02dad-36de-4c99-9f7c-3b94a5470d08" />
+
 
 *Figure 2. The first two panels show the continuous values of X and Y. The third uses the colors from Figure 1 to show the joint classes. Both simulated rasters were scaled to 0–1 and classified using breaks at 1/3 and 2/3.*
 
