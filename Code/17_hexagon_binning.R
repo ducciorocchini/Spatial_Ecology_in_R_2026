@@ -5,6 +5,7 @@
 library(hexbin)
 library(terra)
 library(imageRy)
+library(ggplot2)
 
 # Importing data
 im.list()
