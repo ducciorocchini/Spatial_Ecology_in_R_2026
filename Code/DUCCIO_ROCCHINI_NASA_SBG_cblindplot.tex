@@ -1,0 +1,247 @@
+\documentclass{beamer}
+
+\usepackage[utf8]{inputenc}
+%\usepackage{default}
+\usepackage{remreset}
+\usepackage{graphicx}
+% \usepackage{simplewick}
+\usepackage{mathtools}
+% preferred Warsaw, Bergen, Goettingen
+
+
+\usetheme{Frankfurt} % Madrid for iavs Frederiksberg | Frankfurt | Execushares | Frankfurt
+% \usetheme{Berlin}
+\usecolortheme{dove} %crane for iavs  dolphin beaver
+% block styles
+\setbeamertemplate{blocks}[rounded][shadow=true]
+%\setbeamertemplate{background canvas}[vertical shading][bottom=white,top=structure.fg!25]
+\setbeamertemplate{sidebar canvas left}[horizontal shading][left=white!40!black,right=black]
+\setbeamercolor{section in toc}{fg=structure}
+
+%  this can be used to draw dots as slides counters: cool!
+% \makeatletter
+% \@removefromreset{subsection}{section}
+% \makeatother
+% \setcounter{subsection}{1}
+
+\begin{document}
+
+\title[\\ ] {Like Mozart in the Nostromo starship: relaxing the xenomorphic nature of colors for colorblind people}
+\author[] % (optional, for multiple authors)
+{~{Duccio Rocchini\\ \footnotesize{Alma Mater Studiorum University of Bologna}\\ \footnotesize{Czech University of Life Sciences}\\
+\scriptsize{Talk held online at:}}}
+\institute[ ] % (optional)
+{
+\includegraphics[width=1\textwidth]{../images/banner_nasa.png}% geoworkshop_geneve_banner_top.jpg
+}
+
+\date[] % (optional)
+{}
+\subject{Informatik}
+
+\maketitle
+
+\AtBeginSection[] % Do nothing for \section*
+{
+\begin{frame}
+\frametitle{Outline}
+\tableofcontents[currentsection]
+\end{frame}
+}
+
+\section{Background: the issue}
+
+\begin{frame}
+\frametitle{Perception of reality through colors}
+\centering
+\includegraphics[width=\textwidth]{../images/ndvi_perception.png}\\
+\end{frame}
+
+\begin{frame}
+\frametitle{Aim}
+\begin{itemize}
+ \item Introducing the issue of \textbf{colorblindness} in remote sensing data outputs
+ \item Proposing algorithms to \textbf{solve the issue} in a straightfoward manner
+\end{itemize}
+\end{frame}
+%
+\begin{frame}
+\frametitle{Free and Open Source Software}
+\centering
+\includegraphics[width=.9\textwidth]{../images/TREE.png}\\
+% \includegraphics[width=.4\textwidth]{../images/ustin.png}\\
+\end{frame}
+%
+\begin{frame}
+\frametitle{Colors in the electromagnetic spectrum}
+\centering
+\includegraphics[width=.7\textwidth]{../images/electromagnetic_spectrum.png}\\
+% \includegraphics[width=.4\textwidth]{../images/natecolevol2.png}\\
+\end{frame}
+%
+\begin{frame}
+\frametitle{Daltonism}
+\centering
+\includegraphics[width=.7\textwidth]{../images/diseases_occhioplus.pdf}\\
+% \includegraphics[width=.4\textwidth]{../images/natecolevol2.png}\\
+\end{frame}
+%
+\begin{frame}
+\frametitle{Colors for colorblind people can lead to an ``alien'' perception of reality}
+\centering
+\includegraphics[width=.7\textwidth]{../images/alien_rainbow.png}\\
+\smallskip
+\scriptisize{Redrawn from: Hans Ruedi Giger, Necronom IV, 1976.}
+\end{frame}
+
+\begin{frame}
+\frametitle{Rainbow color palettes in scientific papers}
+\centering
+\includegraphics[width=\textwidth]{../images/simul1.png}\\
+\end{frame}
+
+\begin{frame}
+\frametitle{Rainbow color palettes in scientific papers}
+\centering
+\includegraphics[width=\textwidth]{../images/rasterdiv_ms2.png}\\
+\smallskip
+\scriptsize{Rocchini et al. (Methods Ecol. Evol., 2023)}
+\end{frame}
+
+\section{How to solve the issue?}
+   \begin{frame}
+ \frametitle{Like Mozart in the Nostromo starship}
+\centering
+\includegraphics[width=0.7\textwidth]{../images/nostromo.png}\\
+\smallskip
+\url{https://www.youtube.com/watch?v=oy2zDJPIgwc}\\
+\scriptsize{Wolfgang Amadeus Mozart (1756-1791) - Eine Kleine Nachtmusik}
+ \end{frame}
+
+\begin{frame}
+\frametitle{Cramieri et al. - Misuse of colors}
+\centering
+\includegraphics[width=.7\textwidth]{../images/cramieri1.png}\\
+\smallskip
+\includegraphics[width=.7\textwidth]{../images/cramieri2.png}\\
+\end{frame}
+
+\begin{frame}
+\frametitle{The \texttt{viridis} R package}
+\centering
+\includegraphics[width=.7\textwidth]{../images/viridis_palettes.png}\\
+\bigskip
+\url{https://CRAN.R-project.org/package=viridis}
+\end{frame}
+
+\begin{frame}
+\frametitle{The \texttt{viridis} R package}
+\centering
+\includegraphics[width=.7\textwidth]{../images/viridis_palettes_blind.png}\\
+\bigskip
+\url{https://CRAN.R-project.org/package=viridis}
+\end{frame}
+
+\begin{frame}
+\frametitle{Color blindness}
+\centering
+\includegraphics[width=.8\textwidth]{../images/twitter_cblindplot.png}\\
+\bigskip
+\url{https://github.com/ducciorocchini/cblindplot}
+\end{frame}
+
+\begin{frame}
+\frametitle{The algorithm}
+\centering
+\includegraphics[width=.7\textwidth]{../images/flow_cblindplot.pdf}\\
+\end{frame}
+
+\begin{frame}
+\frametitle{The \texttt{cblind.plot()} function}
+\centering
+\includegraphics[width=\textwidth]{../images/cblindplot_function.png}\\
+\end{frame}
+%
+\begin{frame}
+\frametitle{What do colorblind people see?}
+\centering
+\includegraphics[width=\textwidth]{../images/vienot_colour_blind.pdf}\\
+\end{frame}
+
+
+\begin{frame}
+\frametitle{The output}
+\centering
+\includegraphics[width=.7\textwidth]{../images/rasterdiv_strict_highres2.png}\\
+\end{frame}
+
+% \begin{frame}
+% \frametitle{The output}
+% \centering
+% \includegraphics[width=.7\textwidth]{../images/rasterdiv_strict_highres.png}\\
+% \end{frame}
+
+\section{Challenges}
+
+\begin{frame}
+\frametitle{PCA problems in managing minima and maxima}
+\centering
+\includegraphics[width=.7\textwidth]{../images/nakamura_pca.png}\\
+\smallskip
+\scriptsize{Nakamura et al. (Ecography, 2020)}
+\end{frame}
+
+\begin{frame}
+\frametitle{Neural networks}
+\centering
+\includegraphics[width=\textwidth]{../images/neural_networks.png}\\
+\end{frame}
+
+\begin{frame}
+\frametitle{The \texttt{nncblind} neural networks algorithm}
+\centering
+\includegraphics[width=\textwidth]{../images/neural_net.png}\\
+\smallskip
+\scriptsize{https://github.com/ducciorocchini/cblindplot/blob/main/R/nncblind.R}
+\end{frame}
+
+
+% \section{Coda}
+\begin{frame}
+\frametitle{Coda}
+\centering
+\includegraphics[width=\textwidth]{../images/alien_daltonic.png}\\
+\end{frame}
+
+
+\begin{frame}
+\frametitle{Coda}
+\centering
+\includegraphics[width=\textwidth]{../images/ecoinf_2023.png}\\
+\end{frame}
+
+\begin{frame}
+ \frametitle{Many thanks!}
+\includegraphics[width=0.2\textwidth]{../images/logo_unibo.jpg}
+\includegraphics[width=0.4\textwidth]{../images/earthbridge_logo.jpg}
+\includegraphics[width=0.3\textwidth]{../images/b3_logo.jpg}
+
+\\
+\smallskip
+\scriptsize{Contact:}\\
+\scriptsize{Duccio Rocchini, PhD} -
+\scriptsize{Full Professor $@$:}\\
+\scriptsize{BIOME Lab, Dept. Biological, Geological and Enviromental Sciences, \\Alma Mater Studiorum University of Bologna, Italy}\\
+\scriptsize{duccio.rocchini@unibo.it - https://www.unibo.it/sitoweb/duccio.rocchini/en}\\
+\vspace{5mm} %5mm vertical space
+\includegraphics[width=0.2\textwidth]{../images/berlin.png}\\
+\smallskip
+\tiny{This presentation has been made by only relying on Free and Open Source philosophy: Linux, \LaTeX, \textsf{R}, GRASS GIS.}
+\\
+\smallskip
+\includegraphics[width=0.2\textwidth]{../images/cc_by_logo_png.png}\\
+\end{frame}
+
+
+
+\end{document}
